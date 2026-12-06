@@ -14,6 +14,6 @@ So now it's possible to babble back and forth with an AI chatbot, fine-tune each
 
 For coding, it's similar, except that I do not dictate the final result. Rather, I fine-tune a prompt that an agent then uses to change the actual code.
 
-Many aspects of this kind of productivity are still clunky. For example, Claude doesn't support its own GitHub plugin in full-duplex mode. GitHub Codespaces, which I often use to try out the code changes that agents make, are pretty clunky on mobile. But these are all minor infrastructure improvements that can either be worked around or fixed by building some custom infrastructure, which I've already started doing. So I expect 2027 to become even more keyboard-free.
+There are still plenty of rough edges and little annoyances with this way of being productive. For example, Claude doesn't support its own GitHub plugin in full-duplex mode. GitHub Codespaces, which I often use to try out the code changes that agents make, are pretty clunky on mobile. But these are all minor infrastructure issues that can either be worked around or fixed with some custom tooling, which I've already started building. So I expect 2027 to become even more keyboard-free.
 
 Mouse and keyboard will still be around, mainly to control legacy software that is hard to use without them.
