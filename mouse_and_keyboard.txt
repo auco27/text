@@ -1,0 +1,19 @@
+The days of mouse and keyboard are over.
+
+Nothing makes me more aware of how much the times have changed than how little I use a mouse and keyboard these days.
+
+Right now, I'm sitting in a café, writing this text by talking to ChatGPT through my headphones and having it commit changes directly to a text file in a GitHub repository.
+
+I started programming when I was 12 years old and may have typed more words in my life than I've spoken. Perhaps that's why I have such a fascination with keyboards. Whenever I'm in an electronics store, I can't walk past the computer section without letting my fingers dance across the keyboards on display. Each triggers a whole range of reactions in me. This one has really flat keys, those keys are too wobbly, oh, this one has a really nice click, and so on. For each keyboard, I notice many details like these immediately.
+
+These days, whenever I have to use a keyboard for something, it feels strangely archaic, as if I'm falling back on an outdated way of interacting with computers.
+
+It's remarkable that, in just one year, things changed so drastically. In 2025, that wasn't the case at all. Over the course of 2026, especially in the second half of the year, voice recognition got so good, LLMs became so much better, and AI chatbots got the ability to communicate with external services, even in full-duplex voice mode.
+
+So now it's possible to babble back and forth with an AI chatbot, fine-tune each line while on the go or in a café, and commit them directly to a repository. For writing a text like this one, this is all that is needed.
+
+For coding, it's similar, except that I do not dictate the final result. Rather, I fine-tune a prompt that an agent then uses to change the actual code.
+
+Many aspects of this kind of productivity are still clunky. For example, Claude doesn't support its own GitHub plugin in full-duplex mode. GitHub Codespaces, which I often use to try out the code changes that agents make, are pretty clunky on mobile. But these are all minor infrastructure improvements that can either be worked around or fixed by building some custom infrastructure, which I've already started doing. So I expect 2027 to become even more keyboard-free.
+
+Mouse and keyboard will still be around, mainly to control legacy software that is hard to use without them.
