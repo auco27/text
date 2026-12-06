@@ -8,7 +8,7 @@ I started programming when I was 12 years old and may have typed more words in m
 
 These days, whenever I have to use a keyboard for something, it feels strangely archaic, as if I'm falling back on an outdated way of interacting with computers.
 
-It's remarkable that, in just one year, things changed so drastically. In 2025, that wasn't the case at all. Over the course of 2026, especially in the second half of the year, voice recognition got so good, LLMs became so much better, and AI chatbots got the ability to communicate with external services, even in full-duplex voice mode.
+It's remarkable that, in just one year, things changed so drastically. Over the course of 2026, especially in the second half of the year, voice recognition got so good, LLMs became so much better, and AI chatbots got the ability to communicate with external services, even in full-duplex voice mode.
 
 So now it's possible to babble back and forth with an AI chatbot, fine-tune each line while on the go or in a café, and commit them directly to a repository. For writing a text like this one, this is all that is needed.
 
