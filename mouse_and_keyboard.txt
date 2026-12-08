@@ -20,4 +20,4 @@ There are still plenty of rough edges and little annoyances with this way of bei
 
 ...
 
-Mouse and keyboard will still be around, mainly to control legacy software that is hard to use without them.
+Mouse and keyboard will still be around, mainly to control legacy software that is hard to use without them. But the days when my productivity happened mainly at the keyboard are over.
