@@ -16,8 +16,6 @@ So now it's possible to babble back and forth with an AI chatbot, fine-tune each
 
 For coding, it's similar, except that I do not dictate the final result. Rather, I fine-tune a prompt that an agent then uses to change the actual code.
 
-There are still plenty of rough edges and little annoyances with this way of being productive.
-
-...
+It took me quite a lot of fine-tuning to make Claude and ChatGPT pleasant to talk to. Out of the box, they didn't fit my style at all. Much too chatty. I prefer silence to narration, but they kept saying things like "Let me check that" or "I'll let you know when I'm done", even when the task took only a second or two. By now, I'm pretty happy with how they behave, especially Claude.
 
 Mouse and keyboard will still be around, mainly to control legacy software that is hard to use without them. But the days when my productivity happened mainly at the keyboard are over.
