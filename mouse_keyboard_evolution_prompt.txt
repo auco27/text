@@ -1,1 +1,3 @@
 Make an svg of the evolution of man. first an ape, then a neanderthaler, then a walking man. Then a 4th position where the person sits cumbersome at a computer. Then a 5th position where they happiliy walk again, talking into their headphones.
+
+No extra elements like text or anything.
