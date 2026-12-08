@@ -3,3 +3,136 @@ Make an SVG of the evolution of man. Output it in plain text.
 First an ape, then a neanderthaler, then a walking man. Then a 4th position where the person sits cumbersome at a computer. Then a 5th position where they happiliy walk again, talking into their headphones.
 
 No extra elements like text or anything.
+
+Google Web:
+
+<svg xmlns="http://w3.org" viewBox="0 0 1100 320" width="100%" height="100%">
+  <defs>
+    <!-- Filter to create a rough, hand-drawn ink/pencil texture -->
+    <filter id="rough-sketch" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.5" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </defs>
+
+  <g fill="none" stroke="#1a1a1a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough-sketch)">
+    
+    <!-- Rough Ground Line -->
+    <path d="M 30 272 Q 280 268, 550 273 T 1070 270" stroke-width="4" opacity="0.85" />
+
+    <!-- STAGE 1: Ape (Knuckle-walking, deeply hunched, long arms) -->
+    <g id="stage-1-ape">
+      <!-- Head -->
+      <ellipse cx="145" cy="182" rx="18" ry="16" transform="rotate(15 145 182)" />
+      <!-- Brow ridge -->
+      <path d="M 155 173 L 165 176" stroke-width="4.5" />
+      <!-- Hunched Spine -->
+      <path d="M 132 192 Q 95 190, 72 222" />
+      <!-- Back/Left Leg (bent) -->
+      <path d="M 72 222 L 56 244 L 64 268 L 76 268" />
+      <!-- Front/Right Leg (bent) -->
+      <path d="M 72 222 L 84 242 L 78 268 L 90 268" />
+      <!-- Long Front Arm (knuckle on ground) -->
+      <path d="M 122 194 L 138 232 L 135 268 L 143 268" />
+      <!-- Long Back Arm (knuckle on ground) -->
+      <path d="M 116 196 L 114 234 L 112 268 L 120 268" />
+    </g>
+
+    <!-- STAGE 2: Neanderthal (Stooped posture, bent knees, heavy brow, holding a club/spear) -->
+    <g id="stage-2-neanderthal">
+      <!-- Head -->
+      <circle cx="315" cy="128" r="20" />
+      <!-- Heavy Brow -->
+      <path d="M 326 120 L 338 122" stroke-width="5" />
+      <!-- Stooped Spine -->
+      <path d="M 308 147 Q 286 172, 282 204" />
+      <!-- Back Leg (bent knee) -->
+      <path d="M 282 204 L 270 236 L 256 268 L 270 268" />
+      <!-- Front Leg (bent knee, stepping) -->
+      <path d="M 282 204 L 306 232 L 302 268 L 318 268" />
+      <!-- Back Arm (swinging forward) -->
+      <path d="M 301 158 L 324 176 L 336 168" />
+      <!-- Front Arm (holding primitive club) -->
+      <path d="M 299 160 L 284 188 L 306 198" />
+      <!-- Wooden Club -->
+      <path d="M 300 212 L 324 162" stroke-width="4.5" />
+      <path d="M 322 166 L 332 146" stroke-width="9" />
+    </g>
+
+    <!-- STAGE 3: Walking Man (Upright posture, confident stride) -->
+    <g id="stage-3-walking-man">
+      <!-- Head -->
+      <circle cx="485" cy="85" r="20" />
+      <!-- Upright Spine -->
+      <path d="M 485 105 L 482 182" />
+      <!-- Back Leg (pushing off) -->
+      <path d="M 482 182 L 460 225 L 442 268 L 456 268" />
+      <!-- Front Leg (striding forward) -->
+      <path d="M 482 182 L 505 224 L 516 268 L 532 268" />
+      <!-- Back Arm (swinging back) -->
+      <path d="M 484 120 L 462 152 L 450 174" />
+      <!-- Front Arm (swinging forward) -->
+      <path d="M 484 120 L 506 150 L 522 168" />
+    </g>
+
+    <!-- STAGE 4: Cumbersome at Computer (Slumped over desk, curved back, neck craned forward) -->
+    <g id="stage-4-computer">
+      <!-- Chair -->
+      <path d="M 622 178 L 624 232 L 664 232" stroke-width="4.5" />
+      <path d="M 642 232 L 642 268" stroke-width="4.5" />
+      <path d="M 625 268 L 660 268" stroke-width="4.5" />
+
+      <!-- Desk -->
+      <path d="M 685 204 L 765 204" stroke-width="5" />
+      <path d="M 750 204 L 750 268" stroke-width="5" />
+
+      <!-- Monitor & Keyboard -->
+      <path d="M 744 152 L 736 188" stroke-width="6" />
+      <path d="M 740 188 L 736 204" stroke-width="4" />
+      <path d="M 724 204 L 748 204" stroke-width="4" />
+      <path d="M 702 201 L 718 201" stroke-width="4" />
+
+      <!-- Person: Head craned forward toward screen -->
+      <circle cx="696" cy="158" r="19" />
+      <!-- Person: Slumped/Curved Spine -->
+      <path d="M 681 170 Q 642 178, 646 224" />
+      <!-- Person: Seated Legs -->
+      <path d="M 646 224 L 684 224 L 682 268 L 696 268" />
+      <path d="M 646 226 L 676 230 L 672 268 L 684 268" />
+      <!-- Person: Arms reaching awkwardly to keyboard -->
+      <path d="M 664 182 L 678 202 L 705 198" />
+      <path d="M 660 185 L 672 206 L 698 201" />
+    </g>
+
+    <!-- STAGE 5: Happily Walking & Talking into Headphones (Upright, bouncy stride, smile, over-ear headphones + mic) -->
+    <g id="stage-5-headphones">
+      <!-- Head -->
+      <circle cx="920" cy="84" r="20" />
+      
+      <!-- Happy Face (eye + big smile) -->
+      <circle cx="928" cy="79" r="1.8" fill="#1a1a1a" />
+      <path d="M 923 89 Q 930 96, 936 88" stroke-width="3.5" />
+
+      <!-- Over-ear Headphones & Boom Mic -->
+      <path d="M 904 76 Q 918 54, 934 74" stroke-width="4.5" />
+      <ellipse cx="914" cy="83" rx="5.5" ry="8" fill="#1a1a1a" />
+      <!-- Mic wire/boom -->
+      <path d="M 916 89 Q 926 98, 937 94" stroke-width="3" />
+      <circle cx="938" cy="94" r="2" fill="#1a1a1a" />
+
+      <!-- Upright Spine (slight happy lean) -->
+      <path d="M 918 104 L 915 180" />
+
+      <!-- Back Leg (lively kick) -->
+      <path d="M 915 180 L 892 220 L 872 256 L 884 262" />
+      <!-- Front Leg (energetic stride) -->
+      <path d="M 915 180 L 942 218 L 954 268 L 970 268" />
+
+      <!-- Back Arm (swinging happily) -->
+      <path d="M 917 118 L 892 146 L 878 162" />
+      <!-- Front Arm (hand raised near headphone/mic while talking) -->
+      <path d="M 917 118 L 944 134 L 932 104" />
+    </g>
+
+  </g>
+</svg>
