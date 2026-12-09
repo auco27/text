@@ -18,6 +18,6 @@ For coding, it's similar, except that I do not dictate the final result. Rather,
 
 It took me quite a lot of fine-tuning to make Claude and ChatGPT pleasant to talk to. Out of the box, they didn't fit my style at all. Much too chatty. I prefer silence to narration, but they kept saying things like "Let me check that" or "I'll let you know when I'm done", even when the task took only a second or two. By now, I'm pretty happy with how they behave, especially Claude.
 
-When I tell people I barely type any more, they often say it would drive them crazy. But picture sitting down with an architect to describe your dream house, or with a chef to plan a dinner. Nobody ever says, 'This is driving me crazy, let's switch to typing.' When the person across from you is clever enough, you just talk, and computers are becoming that clever.
+When I tell people I barely type any more, they often say it would drive them crazy. But picture sitting down with an architect to describe your dream house, or with a chef to plan a dinner. Nobody ever says, 'This is driving me crazy, let's switch to typing.' When the person across from you is smart enough, you just talk, and computers are becoming that smart.
 
 Mouse and keyboard will still be around, mainly to control legacy software that is hard to use without them. But the days when my productivity happened mainly at the keyboard are over.
