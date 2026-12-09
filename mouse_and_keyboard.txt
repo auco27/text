@@ -1,6 +1,6 @@
-The days of mouse and keyboard are over.
+The days of keyboard and mouse are over.
 
-Nothing makes me more aware of how much the times have changed than how little I use a mouse and keyboard these days.
+Nothing makes me more aware of how much the times have changed than how little I use a keyboard and mouse these days.
 
 Right now, I'm sitting in a café, writing this text by talking to ChatGPT through my headphones and having it commit changes directly to a text file in a GitHub repository.
 
@@ -20,4 +20,4 @@ It took me quite a lot of fine-tuning to make Claude and ChatGPT pleasant to tal
 
 When I tell people about this, most seem skeptical that it would work for them. One person recently replied, "This would drive me crazy." But picture sitting down with an architect to describe your dream house, or with a chef to plan a dinner. Nobody ever says, "This is driving me crazy, let's switch to typing." When the person across from you is smart enough, you just talk, and computers are becoming that smart.
 
-Mouse and keyboard will still be around, mainly to control legacy software that is hard to use without them. But the days when my productivity happened mainly at the keyboard are over.
+Keyboard and mouse will still be around, mainly to control legacy software that is hard to use without them. But the days when my productivity happened mainly at the keyboard are over.
